@@ -153,6 +153,7 @@ vercel
 Set environment variables in Vercel project settings:
 - `MONGODB_URI`
 - `JWT_SECRET`
+- `CORS_ORIGIN` (comma-separated allowed frontend origins)
 - `PORT` (optional, serverless ignores fixed ports but safe to keep)
 
 Then deploy production:
