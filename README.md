@@ -136,3 +136,27 @@ Frontend runs on `http://localhost:3000` and points to backend at `http://localh
 - Set production env vars:
   - Backend: `MONGODB_URI`, `JWT_SECRET`, `PORT`
   - Frontend: `REACT_APP_API_URL`
+
+### Deploy Backend on Vercel
+
+This backend is now Vercel-ready with:
+- `backend/api/index.js` serverless entrypoint
+- `backend/vercel.json` rewrite to route all requests to Express app
+
+Deploy steps:
+
+```bash
+cd backend
+vercel
+```
+
+Set environment variables in Vercel project settings:
+- `MONGODB_URI`
+- `JWT_SECRET`
+- `PORT` (optional, serverless ignores fixed ports but safe to keep)
+
+Then deploy production:
+
+```bash
+vercel --prod
+```
